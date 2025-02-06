@@ -24,6 +24,20 @@ return new class extends Migration
                 ->after('two_factor_recovery_codes')
                 ->nullable();
         });
+
+        Schema::table('admins', function (Blueprint $table) {
+            $table->text('two_factor_secret')
+                ->after('password')
+                ->nullable();
+
+            $table->text('two_factor_recovery_codes')
+                ->after('two_factor_secret')
+                ->nullable();
+
+            $table->timestamp('two_factor_confirmed_at')
+                ->after('two_factor_recovery_codes')
+                ->nullable();
+        });
     }
 
     /**

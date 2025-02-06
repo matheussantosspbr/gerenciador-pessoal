@@ -11,17 +11,21 @@
         <link rel="preconnect" href="https://fonts.bunny.net">
         <link href="https://fonts.bunny.net/css?family=figtree:400,500,600&display=swap" rel="stylesheet" />
         <link href="resources/css/app.css" rel="stylesheet" />
+        <script src="{{asset('/js/jquery-3.7.1.min.js')}}"></script>
 
         <!-- Scripts -->
         @vite(['resources/css/app.css', 'resources/js/app.js'])
 
         <!-- Styles -->
         @livewireStyles
+
+        <!-- Font Awesome -->
+        <script src="https://kit.fontawesome.com/427ab6f06b.js" crossorigin="anonymous"></script>
     </head>
     <body class="font-sans antialiased flex justify-end items-center h-full">
         @include('layouts.admin.header')
         @include('layouts.admin.left')
-        <main class="w-4/5 h-full pt-20 pl-10">
+        <main class="w-4/5 h-full pt-28 pl-10">
             @yield('content')
         </main>
         @livewireScripts

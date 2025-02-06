@@ -9,6 +9,9 @@ use Illuminate\Foundation\Auth\User as Authenticatable;
 
 class Admin extends Authenticatable
 {
+
+    protected $primaryKey = 'id_admin';
+    
     protected $fillable = [
         'id_admin',
         'name',
@@ -36,7 +39,7 @@ class Admin extends Authenticatable
             'id_admin' => 'f3fe59df-7cda-4299-adcd-2edd2502c02a',
             'name' => 'admin',
             'email' => 'admin@admin.com',
-            'password' => Hash::make('123456789'),
+            'password' => bcrypt('123456789'),
         ]);
     }
 }

@@ -1,7 +1,7 @@
 @extends('layouts.admin.app')
 
 @section('content')
-    <h1 class="font-bold">Dashboard</h1>
+    {{-- <h1 class="font-bold">Dashboard - {{Auth::guard('admins')}}</h1> --}}
     <ol role="list" class="flex items-center justify-start">
         <li>
             <div>
