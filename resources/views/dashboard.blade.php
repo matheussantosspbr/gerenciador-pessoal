@@ -1,4 +1,6 @@
-@extends('layouts.app')
+@extends('layouts.user.app')
 @section('content')
-as
+<section class="py-10 pr-8">
+    <h1>A soma é: </h1>
+</section>
 @endsection

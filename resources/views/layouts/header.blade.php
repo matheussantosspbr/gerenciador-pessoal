@@ -1,4 +1,4 @@
-<header class="bg-white">
+<header class=" bg-cyan-500  text-white">
     <nav class="mx-auto flex max-w-7xl items-center justify-between p-6 lg:px-8" aria-label="Global">
       <div class="flex lg:flex-1">
         <a href="#" class="-m-1.5 p-1.5">
@@ -124,17 +124,17 @@
           </div>
         </div> --}}
   
-        <a href="{{route('home')}}" class="text-sm/6 font-semibold text-gray-900">Início</a>
-        <a href="#price" class="text-sm/6 font-semibold text-gray-900">Planos</a>
-        {{-- <a href="#price" class="text-sm/6 font-semibold text-gray-900">Company</a> --}}
+        <a href="{{route('home')}}" class="text-sm/6 font-semibold ">Início</a>
+        <a href="#price" class="text-sm/6 font-semibol">Planos</a>
+        {{-- <a href="#price" class="text-sm/6 font-semibol">Company</a> --}}
       </div>
       <div class="hidden lg:flex lg:flex-1 lg:justify-end">
         @if (Route::has('login'))
             <nav class="-mx-3 flex flex-1 justify-end">
                 @auth
-                    <form method="POST" action="{{ route('admin.api.logout') }}" class="rounded-md px-3 py-2 text-black ring-1 ring-transparent transition hover:text-black/70 focus:outline-none focus-visible:ring-[#FF2D20]"><button type="submit">Logout</button></form>
+                    <form method="POST" action="#" class="rounded-md px-3 py-2 text-black ring-1 ring-transparent transition hover:text-black/70 focus:outline-hidden focus-visible:ring-[#FF2D20]"><button type="submit">Logout</button></form>
                 @else
-                    <a href="{{ route('login') }}" class="text-sm/6 font-semibold text-gray-900 p-1 px-2 mr-2">Log in</a>
+                    <a href="{{ route('login') }}" class="text-sm/6 font-semibol p-1 px-2 mr-2">Log in</a>
                     @if (Route::has('register'))
                         <a href="{{ route('register') }}" class="text-sm/6 font-semibold text-white bg-violet-600 p-1 px-2 rounded-md hover:bg-violet-400">Register</a>
                     @endif
@@ -197,7 +197,7 @@
                         @auth
                             <a
                                 href="{{ url('/dashboard') }}"
-                                class="rounded-md px-3 py-2 text-black ring-1 ring-transparent transition hover:text-black/70 focus:outline-none focus-visible:ring-[#FF2D20]"
+                                class="rounded-md px-3 py-2 text-black ring-1 ring-transparent transition hover:text-black/70 focus:outline-hidden focus-visible:ring-[#FF2D20]"
                             >
                                 Dashboard
                             </a>

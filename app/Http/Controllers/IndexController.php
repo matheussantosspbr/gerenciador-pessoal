@@ -4,11 +4,16 @@ namespace App\Http\Controllers;
 
 use App\Http\Controllers\Controller;
 
-class HomeController extends Controller
+class IndexController extends Controller
 {
 
     public function index()
     {
         return view('home');
+    }
+
+    public function register()
+    {
+        return view('auth.register');
     }
 }

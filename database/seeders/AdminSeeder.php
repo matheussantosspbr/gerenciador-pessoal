@@ -2,7 +2,7 @@
 
 namespace Database\Seeders;
 
-use App\Models\Admin\Auth\Admin;
+use App\Models\Admin\Admin;
 use Illuminate\Support\Str;
 
 class AdminSeeder
@@ -13,10 +13,11 @@ class AdminSeeder
     public static function run(): void
     {
         Admin::create([
-            'id_admin' => fake()->uuid(),
+            'uuid' => fake()->uuid(),
             'name' => fake()->name(),
             'email' => 'admin@admin.com',
             'email_verified_at' => now(),
+            'status' => true,
             'password' => bcrypt('password'),
             'two_factor_secret' => null,
             'two_factor_recovery_codes' => null,
